@@ -1,0 +1,54 @@
+body{
+    background-color: #f8f9fa;
+    color: #333333;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #264653;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+nav{
+    background-color: #2a9d8f;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+footer{
+    text-align: center;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+nav a{ 
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header p{
+    font-style: italic;
+}
+
+main h2{
+    color: #264653;
+    border-bottom:  2px solid #2a9d8f;
+}
+
+article h3{
+    color: #e76f51;
+}
+
+footer a{
+    color: #6c757d;
+}
+
+section > p{
+    font-size: 18px;
+}
+

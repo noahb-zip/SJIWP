@@ -1,0 +1,82 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #eef2f5;
+  color: #333333;
+  margin: 0;
+}
+
+header {
+  background-color: #264653;
+  color: white;
+  padding: 12px 30px;
+}
+
+h1 {
+  margin: 0;
+}
+
+nav {
+  background-color: #2a9d8f;
+  padding: 8px 30px;
+}
+
+main {
+  max-width: 640px;
+  margin: 20px auto;
+}
+
+article {
+  background-color: white;
+  border-radius: 14px;
+  padding: 8px 14px;
+  margin: 10px 0;
+  box-shadow: 0 1px 3px #b8c2cc;
+}
+
+h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #2a9d8f;
+}
+
+p {
+  margin: 4px 0;
+}
+
+footer {
+  text-align: center;
+  color: #6c757d;
+  font-size: 14px;
+  padding: 20px;
+}
+
+/* ===== U nastavku dodaj pravila ===== */
+
+/* 1. odgovori: kako ćemo označiti članak unutar članka i dodati mu css deklaraciju */
+article article
+{   background-color: #e3f2fd; 
+    margin-left: 40px; 
+}
+
+/* 2. pitanje: ako dodamo selektor article p i njegovu deklaraciju za veći font { font-size: 20px; }
+      -> povećat će se i odgovori. Kako ćemo povećati samo glavne poruke? / kasnije Obriši pravilo. */
+
+      main > article > p
+      {
+        font-size: 20px;
+      }
+
+/* 3. želimo linkovima u navigaciji dodati deklaraciju { color: white; font-weight: bold; text-decoration: none; } zamka: nav, a  ili nav a */
+
+nav, a{
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+/* 4. dodaj Atributni selektor: narančasta je samo poveznica na video, jedina s target="_blank". a[target="_blank"] { color: #e76f51; font-weight: bold; } */
+
+a[target="_blank"] 
+{ color: #e76f51;
+  font-weight: bold; }
